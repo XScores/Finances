@@ -1410,6 +1410,13 @@
     #charitiesBody.sp-sorted .sp-grip, #assetsBody.sp-sorted .sp-grip { opacity: 0.35; }
     .figures-stale { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; border-radius: 8px; padding: 10px 12px; margin: 8px 0; font-weight: 600; }
     #figuresLinks p { margin: 6px 0; }
+
+/* Right-sized fields (V235): width fits the data, not the page */
+.field input.date-input{width:13ch;max-width:100%}
+.field input[type="number"]{width:15ch;max-width:100%}
+.field input[type="text"]:not(.date-input){width:32ch;max-width:100%}
+.field select{width:auto;max-width:100%}
+#introKidsNames input,#introParentsNames input{width:32ch;max-width:100%}
 </style>
 <script type="text/javascript">
   // Apply the saved appearance (V56) before the page renders, so there is
@@ -1448,7 +1455,7 @@
     <button type="button" class="nav-item" data-page="help" onclick="showPage('help')">Explanations &amp; Help</button>
     <button type="button" class="nav-item" data-page="calcs" onclick="showPage('calcs')">Calculations Used</button>
     <div class="sidebar-spacer"></div>
-    <div class="sidebar-foot">Financial Planner · Version 234 · December 23, 2026<br>Entries are saved in this browser as you type.</div>
+    <div class="sidebar-foot">Financial Planner · Version 235 · December 23, 2026<br>Entries are saved in this browser as you type.</div>
   </aside>
   <div id="drawerOverlay"></div>
   <main class="main">
@@ -2113,7 +2120,7 @@
     <p class="fine">No names, dates, salaries, savings or spending — a fresh planner. Its heading reads “Financial Planner”, with “For Illustrative and educational purposes only, not official financial advice” beside it.</p>
     <button id="saveBlank" type="button">Save a Blank Copy</button>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 
@@ -2123,7 +2130,7 @@
     <div class="modal-body">
     <div id="taxModalBody"></div>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 
@@ -2153,15 +2160,15 @@
       <div class="hint">Leave your partner's name and birthdate blank if this plan is just for you.</div>
       <div class="field"><label>Dependents</label>
         <div class="intro-dep-row"><label class="intro-opt"><input type="checkbox" id="introKidsChk" data-nosave=""> Children</label><span class="intro-count" id="introKidsRow" style="display:none;">How many children? <input id="introKidsN" type="number" placeholder="$0" min="1" max="99" value="1" data-nosave="" inputmode="decimal"></span></div>
-        <div class="intro-dep-row"><label class="intro-opt"><input type="checkbox" id="introParentsChk" data-nosave=""> Aging parents I help care for</label><span class="intro-count" id="introParentsRow" style="display:none;">How many parents? <input id="introParentsN" type="number" placeholder="$0" min="1" max="99" value="1" data-nosave="" inputmode="decimal"></span></div>
         <div id="introKidsNames"></div>
+        <div class="intro-dep-row"><label class="intro-opt"><input type="checkbox" id="introParentsChk" data-nosave=""> Aging parents I help care for</label><span class="intro-count" id="introParentsRow" style="display:none;">How many parents? <input id="introParentsN" type="number" placeholder="$0" min="1" max="99" value="1" data-nosave="" inputmode="decimal"></span></div>
         <div id="introParentsNames"></div>
         <div class="hint" id="introFamilyHint" style="display:none;">Each name gets its own folder under Family Expenses in Household expenses, ready to fill in.</div>
       </div>
     </div>
     <button id="introModalStart" type="button">Start Planning</button>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 
@@ -2181,7 +2188,7 @@
     <p class="hint">The receipt is added as a new actual expense in the folder you pick, and changes your totals. Existing estimates stay until you delete them. The photo is stored only on this device.</p>
     <button id="receiptSave" type="button">Add to Household Expenses</button>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 <div class="modal-overlay" id="settingsModal">
@@ -2203,7 +2210,7 @@
     <div style="display:flex;align-items:center;gap:12px;margin-top:10px"><label for="figuresYear">Figures updated to year</label><input id="figuresYear" type="number" step="1" min="2026" max="2100" value="2026" data-nosave="" style="width:6ch;flex:0 0 auto" inputmode="decimal"></div>
     <button id="figuresGoCalcs" type="button">Open Calculations Used</button>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 <div class="modal-overlay" id="pensionModal">
@@ -2227,7 +2234,7 @@
     </div>
     <p class="fine">The rates shown are each plan’s standard formula. If your employer’s plan differs, pick Custom and enter its own figures — or check your plan booklet and pension statement.</p>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 
@@ -2240,7 +2247,7 @@
     <h3 id="flagIndexed">Indexed</h3>
     <p>Tick this when the amount rises with inflation each year, so it keeps its buying power — the same way the pension, CPP / QPP and OAS are indexed. A $240-a-year income shows as $270 at age 70, six years at 2% inflation from age 64. Leave it unticked when the amount is fixed and will not grow, and it stays at what was entered in every year — so it buys less over time.</p>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 <div class="modal-overlay" id="maxCppTfsaModal">
@@ -2252,7 +2259,7 @@
     <h3 id="tfsaRoomSection">TFSA Annual Room</h3>
     <p>The new TFSA contribution room granted each January. It is indexed by inflation in $500 steps — so it only rises when inflation has pushed it up by a full $500. The 2027 limit is $7,500 a year (announced by CRA on December 1, 2026). Change it if CRA raises the limit.</p>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 
@@ -2265,7 +2272,7 @@
     <h3 id="ampeSection">AMPE</h3>
     <p>Average Maximum Pensionable Earnings — the CPP earnings ceiling for the year. The workplace pension formula splits your best-five salary at this amount: one percentage applies to the part below it, another to the part above it. For the federal plan that is 1.375% below the AMPE and 2% above it, per year of service, plus a bridge benefit of 0.625% of best-five up to the AMPE, paid only until 65. The 2026 figure is $69,180; change it if CRA raises it.</p>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 
@@ -2279,7 +2286,7 @@
     <button id="customFreqSave" type="button">Save</button>
     <button id="customFreqCancel" type="button" class="cancel">Cancel</button>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 <div class="modal-overlay" id="addHeadingModal">
@@ -2291,7 +2298,7 @@
     <button id="addHeadingSave" type="button">Add Folder</button>
     <button id="addHeadingCancel" type="button" class="cancel">Cancel</button>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 
@@ -2312,7 +2319,7 @@
       <button type="button" id="editFolderCancel" class="cancel">Close</button>
     </div>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 
@@ -2324,7 +2331,7 @@
     <button type="button" id="deleteFolderConfirm">Delete Folder</button>
     <button type="button" id="deleteFolderCancel" class="cancel">Cancel</button>
     </div>
-    <div class="modal-foot">Financial Planner · Version 234 · December 23, 2026</div>
+    <div class="modal-foot">Financial Planner · Version 235 · December 23, 2026</div>
   </div>
 </div>
 
@@ -7042,7 +7049,7 @@ function blankHtml() {
 
 function openSaveModal() {
   var fn = document.getElementById('saveFileName');
-  if (fn && !fn.value) fn.value = 'FinancialPlanner-V234.html';
+  if (fn && !fn.value) fn.value = 'FinancialPlanner-V235.html';
   document.getElementById('saveModal').classList.add('open');
 }
 function closeSaveModal() {
@@ -7226,7 +7233,7 @@ function applyIntroSetup() {
 function saveWithData() {
   var fn = document.getElementById('saveFileName');
   var name = fn ? fn.value.trim() : '';
-  if (!name) name = 'FinancialPlanner-V234.html';
+  if (!name) name = 'FinancialPlanner-V235.html';
   if (name.slice(-5).toLowerCase() !== '.html') name += '.html';
   downloadHtml(name, portableHtml());
   closeSaveModal();
@@ -8088,7 +8095,7 @@ function buildReport() {
   }
   var surv = solo ? '' : '<h2>If One of You Dies First</h2><table>' + document.querySelector('#survivorSection .surv-table').innerHTML + '</table>';
   var html = '<h1>Retirement plan: ' + esc(n1) + (solo ? '' : ' and ' + esc(n2)) + '</h1>' +
-    '<div class="rp-sub">Prepared ' + dstr + ' with the Financial Planner, version 234. For illustration and education only; not official financial advice.</div>' +
+    '<div class="rp-sub">Prepared ' + dstr + ' with the Financial Planner, version 235. For illustration and education only; not official financial advice.</div>' +
     '<h2>At a Glance</h2>' + kv([
       [t('incomeLabel'), t('income') + ' (' + t('incomeSub') + ')'],
       [t('pensionLabel'), t('pension')],
